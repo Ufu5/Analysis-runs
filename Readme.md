@@ -6,10 +6,10 @@ This project quantifies shifts in user sentiment over time, isolates primary pro
 
 ---
 
-## 📊 Dataset Overview
+## 📊 Dataset overview
 
 * **Total Reviews Analyzed:** 6,592
-* **Target Segment:** Freelancers, Independents, and Small-to-Medium Businesses (SMBs)
+* **Target Segment:** Freelancers, Independents and Small-to-Medium Businesses (SMBs)
 * **Timeframe:** September 2017 – December 2026
 * **Rating Distribution:**
   * **4–5 Stars (Positive):** 5,638 reviews (85.53%)
@@ -21,7 +21,7 @@ This project quantifies shifts in user sentiment over time, isolates primary pro
 
 ---
 
-## 📈 Sentiment Trend: The 2024–2026 Friction Surge
+## 📈 Sentiment trend: The 2024–2026 friction surge
 
 While historical sentiment remained overwhelmingly positive prior to 2024, negative review share (`1–2 stars`) quadrupled over a three-year span:
 
@@ -36,7 +36,7 @@ Across **2025–2026 combined**, negative reviews accounted for **24.43%** (398 
 
 ---
 
-## 🔍 Primary Friction Themes (1–2 Star Reviews)
+## 🔍 Primary friction themes (1–2 Star Reviews)
 
 Using multi-label keyword and regex pattern matching across the 838 negative reviews, seven core friction areas emerged (reviews may match multiple themes):
 
@@ -58,9 +58,9 @@ Using multi-label keyword and regex pattern matching across the 838 negative rev
 
 ---
 
-## 🗺️ Synthesized Escalation Journey (1-Star Pattern)
+## 🗺️ Synthesized escalation journey (1-Star Pattern)
 
-Qualitative synthesis of 1-star reviews reveals a recurring 8-stage failure loop when users encounter an account or payment block:
+Qualitative synthesis of 1-star reviews suggest a recurring 8-stage failure loop when users encounter an account or payment block:
 
 ```text
 [1. Loss of Access / Frozen Funds]
@@ -87,22 +87,22 @@ Qualitative synthesis of 1-star reviews reveals a recurring 8-stage failure loop
 [8. Account Closure & Churn to Competitor]
 ```
 
-### Anonymized User Pain-Point Summaries
-* **Context Loss Across Agents:** Users report waiting 24–48 hours per reply, only to have a new support agent join the thread without reading prior messages—forcing business owners to spend more time managing support tickets than running their business.
-* **Omnichannel Dead-Ends:** When a device becomes disenrolled or an account is locked, users describe getting trapped in an in-app chatbot loop while phone support redirects them to an unmonitored or slow email queue.
-* **Regulatory Catch-22s:** Newly onboarded or restricted users report circular compliance blocks (e.g., needing account details to obtain a regulatory document, while the account remains locked until that document is provided).
+### Anonymized user painpoint summaries
+* **Context loss across agents:** Users report waiting 24–48 hours per reply, only to have a new support agent join the thread without reading prior messages—forcing business owners to spend more time managing support tickets than running their business.
+* **Omnichannel dead ends:** When a device becomes disenrolled or an account is locked, users describe getting trapped in an in-app chatbot loop while phone support redirects them to an unmonitored or slow email queue.
+* **Regulatory catch-22s:** Newly onboarded or restricted users report circular compliance blocks (e.g., needing account details to obtain a regulatory document, while the account remains locked until that document is provided).
 
 ---
 
-## 🛠️ Methodology & Limitations
+## 🛠️ Methodology & limitations
 
-* **Classification Approach:** Themes were extracted using French-language keyword/regex dictionaries covering payment operations, support channels, billing, authentication, B2B accounting tools, KYC/compliance, and app stability.
-* **Non-Mutually Exclusive Counts:** Because a single review often describes cascading issues (e.g., an app bug blocking a transfer, followed by slow support), theme percentages sum to >100%.
-* **Directional Estimates:** Keyword matching provides fast, reproducible volume estimates across large datasets, though subtle sarcasm or implicit complaints may require supervised LLM classification for finer precision.
+* **Classification approach:** Themes were extracted using French-language keyword/regex dictionaries covering payment operations, support channels, billing, authentication, B2B accounting tools, KYC/compliance, and app stability.
+* **Non-mutually exclusive counts:** Because a single review often describes cascading issues (e.g., an app bug blocking a transfer, followed by slow support), theme percentages sum to >100%.
+* **Directional estimates:** Keyword matching provides fast, reproducible volume estimates across large datasets, though subtle sarcasm or implicit complaints may require supervised LLM classification for finer precision.
 
 ---
 
-## 🚀 Potential Next Steps
+## 🚀 Potential next steps
 
 * [ ] Add zero-shot or fine-tuned transformer classification to compare against regex baseline counts.
 * [ ] Correlate negative review spikes with specific app release versions and pricing/tier changes.
