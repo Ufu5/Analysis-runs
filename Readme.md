@@ -10,7 +10,7 @@ An outside-in qualitative research and product strategy case study examining **1
 
 ## Research question
 
-> *"What happens when technical, onboarding, or compliance friction collides with slow, automated, or disconnected customer support during high-stakes business moments?"*
+> *"What happens when technical, onboarding or compliance friction collides with slow, automated or disconnected customer support during critical business moments?"*
 
 ---
 
