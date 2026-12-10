@@ -1,8 +1,8 @@
-# B2B Fintech Mobile App Friction & Customer Journey Analysis
+# Customer insights analysis of a B2B fintech android app 
 
 An exploratory text-mining and voice-of-customer (VoC) analysis of **6,592** mobile app reviews (`Google Play`, French market) targeting freelancers, independent contractors, and SMBs between **September 2017 and December 2026**.
 
-This project quantifies shifts in user sentiment over time, isolates primary product and support friction points, and maps out the recurring escalation journey experienced by dissatisfied users.
+This project quantifies shifts in user sentiment over time, isolates primary product + support friction points and attempts to determine the recurring escalation journey experienced by dissatisfied users.
 
 ---
 
