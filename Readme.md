@@ -93,7 +93,7 @@ Because review text captures lived severity rather than system timestamps, metri
 | **Support continuity** | Reduction in 1-star reviews combining friction with bot loops or broken callbacks | Ticket resolution efficiency & support-driven churn | **Multi-contact / re-escalation rate** on active blocks; handoff context continuity; callback fulfillment rate |
 | **Billing, exits & trust** | Reduction in 1-star reviews citing post-exit charges or fraud/hacking mishandling | Net retention & security incident containment | **Post-cancellation billing error rate**; clean exit completion rate; human response SLA on fraud/lockout reports |
 
-> **Assumptions & what I'd validate internally:** Because this is an outside-in study of **117 one-star reviews**, recommendations are prioritized using visible complaint volume, severity, and theme overlap rather than full-population rates or engineering sprint estimates. With internal access, I would validate these priorities against **support ticket & callback logs**, **KYC/onboarding funnel drop-offs**, **authentication/crash telemetry**, and **full resolution-time distributions** to accurately size engineering effort.
+> **Assumptions & what I'd validate internally:** Since this is an outside-in study of **117 one-star reviews**, recommendations are prioritized using visible complaint volume, severity, and theme overlap rather than full-population rates or engineering sprint estimates. With internal access, I would validate these priorities against **support ticket & callback logs**, **KYC/onboarding funnel drop-offs**, **authentication/crash telemetry**, and **full resolution-time distributions** to accurately size engineering effort.
 
 ---
 
